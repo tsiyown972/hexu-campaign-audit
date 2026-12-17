@@ -27,7 +27,7 @@ python run_p3.py --demo --backend replay --variant v2
 
 交互式本地服务可运行 `python -m pip install -r requirements.txt` 后 `python server.py`，打开 http://127.0.0.1:8766 。默认不调用付费模型。
 
-真实模型调用为可选功能，运行 `python server.py --live` 会提示输入自己的 Key。也可用环境变量 DEEPSEEK_API_KEY。不要将 Key 写入文件或提交。
+真实模型调用为可选功能，运行 `python server.py --live` 会提示输入自己的 Key。也可用环境变量 DEEPSEEK_API_KEY。
 
 ## 历史离线评测
 
