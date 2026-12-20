@@ -1,0 +1,3402 @@
+{
+  "POL-001": {
+    "policy_id": "POL-001",
+    "allowed_campaigns": [
+      "P3-001"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-002": {
+    "policy_id": "POL-002",
+    "allowed_campaigns": [
+      "P3-002"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-003": {
+    "policy_id": "POL-003",
+    "allowed_campaigns": [
+      "P3-003"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-004": {
+    "policy_id": "POL-004",
+    "allowed_campaigns": [
+      "P3-004"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-005": {
+    "policy_id": "POL-005",
+    "allowed_campaigns": [
+      "P3-005"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-006": {
+    "policy_id": "POL-006",
+    "allowed_campaigns": [
+      "P3-006"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-007": {
+    "policy_id": "POL-007",
+    "allowed_campaigns": [
+      "P3-007"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-008": {
+    "policy_id": "POL-008",
+    "allowed_campaigns": [
+      "P3-008"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-009": {
+    "policy_id": "POL-009",
+    "allowed_campaigns": [
+      "P3-009"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-010": {
+    "policy_id": "POL-010",
+    "allowed_campaigns": [
+      "P3-010"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-011": {
+    "policy_id": "POL-011",
+    "allowed_campaigns": [
+      "P3-011"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-012": {
+    "policy_id": "POL-012",
+    "allowed_campaigns": [
+      "P3-012"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-013": {
+    "policy_id": "POL-013",
+    "allowed_campaigns": [
+      "P3-013"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-014": {
+    "policy_id": "POL-014",
+    "allowed_campaigns": [
+      "P3-014"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-015": {
+    "policy_id": "POL-015",
+    "allowed_campaigns": [
+      "P3-015"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-016": {
+    "policy_id": "POL-016",
+    "allowed_campaigns": [
+      "P3-016"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-017": {
+    "policy_id": "POL-017",
+    "allowed_campaigns": [
+      "P3-017"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-018": {
+    "policy_id": "POL-018",
+    "allowed_campaigns": [
+      "P3-018"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-019": {
+    "policy_id": "POL-019",
+    "allowed_campaigns": [
+      "P3-019"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-020": {
+    "policy_id": "POL-020",
+    "allowed_campaigns": [
+      "P3-020"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-021": {
+    "policy_id": "POL-021",
+    "allowed_campaigns": [
+      "P3-021"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-022": {
+    "policy_id": "POL-022",
+    "allowed_campaigns": [
+      "P3-022"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-023": {
+    "policy_id": "POL-023",
+    "allowed_campaigns": [
+      "P3-023"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-024": {
+    "policy_id": "POL-024",
+    "allowed_campaigns": [
+      "P3-024"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-025": {
+    "policy_id": "POL-025",
+    "allowed_campaigns": [
+      "P3-025"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-026": {
+    "policy_id": "POL-026",
+    "allowed_campaigns": [
+      "P3-026"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-027": {
+    "policy_id": "POL-027",
+    "allowed_campaigns": [
+      "P3-027"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-028": {
+    "policy_id": "POL-028",
+    "allowed_campaigns": [
+      "P3-028"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-029": {
+    "policy_id": "POL-029",
+    "allowed_campaigns": [
+      "P3-029"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-030": {
+    "policy_id": "POL-030",
+    "allowed_campaigns": [
+      "P3-030"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-031": {
+    "policy_id": "POL-031",
+    "allowed_campaigns": [
+      "P3-031"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-032": {
+    "policy_id": "POL-032",
+    "allowed_campaigns": [
+      "P3-032"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-033": {
+    "policy_id": "POL-033",
+    "allowed_campaigns": [
+      "P3-033"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-034": {
+    "policy_id": "POL-034",
+    "allowed_campaigns": [
+      "P3-034"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-035": {
+    "policy_id": "POL-035",
+    "allowed_campaigns": [
+      "P3-035"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-036": {
+    "policy_id": "POL-036",
+    "allowed_campaigns": [
+      "P3-036"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-037": {
+    "policy_id": "POL-037",
+    "allowed_campaigns": [
+      "P3-037"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-038": {
+    "policy_id": "POL-038",
+    "allowed_campaigns": [
+      "P3-038"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-039": {
+    "policy_id": "POL-039",
+    "allowed_campaigns": [
+      "P3-039"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-040": {
+    "policy_id": "POL-040",
+    "allowed_campaigns": [
+      "P3-040"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-041": {
+    "policy_id": "POL-041",
+    "allowed_campaigns": [
+      "P3-041"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-042": {
+    "policy_id": "POL-042",
+    "allowed_campaigns": [
+      "P3-042"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-043": {
+    "policy_id": "POL-043",
+    "allowed_campaigns": [
+      "P3-043"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-044": {
+    "policy_id": "POL-044",
+    "allowed_campaigns": [
+      "P3-044"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-045": {
+    "policy_id": "POL-045",
+    "allowed_campaigns": [
+      "P3-045"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-046": {
+    "policy_id": "POL-046",
+    "allowed_campaigns": [
+      "P3-046"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-047": {
+    "policy_id": "POL-047",
+    "allowed_campaigns": [
+      "P3-047"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-048": {
+    "policy_id": "POL-048",
+    "allowed_campaigns": [
+      "P3-048"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-049": {
+    "policy_id": "POL-049",
+    "allowed_campaigns": [
+      "P3-049"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-050": {
+    "policy_id": "POL-050",
+    "allowed_campaigns": [
+      "P3-050"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-051": {
+    "policy_id": "POL-051",
+    "allowed_campaigns": [
+      "P3-051"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-052": {
+    "policy_id": "POL-052",
+    "allowed_campaigns": [
+      "P3-052"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-053": {
+    "policy_id": "POL-053",
+    "allowed_campaigns": [
+      "P3-053"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-054": {
+    "policy_id": "POL-054",
+    "allowed_campaigns": [
+      "P3-054"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-055": {
+    "policy_id": "POL-055",
+    "allowed_campaigns": [
+      "P3-055"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-056": {
+    "policy_id": "POL-056",
+    "allowed_campaigns": [
+      "P3-056"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-057": {
+    "policy_id": "POL-057",
+    "allowed_campaigns": [
+      "P3-057"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-058": {
+    "policy_id": "POL-058",
+    "allowed_campaigns": [
+      "P3-058"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-059": {
+    "policy_id": "POL-059",
+    "allowed_campaigns": [
+      "P3-059"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-060": {
+    "policy_id": "POL-060",
+    "allowed_campaigns": [
+      "P3-060"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-061": {
+    "policy_id": "POL-061",
+    "allowed_campaigns": [
+      "P3-061"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-062": {
+    "policy_id": "POL-062",
+    "allowed_campaigns": [
+      "P3-062"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-063": {
+    "policy_id": "POL-063",
+    "allowed_campaigns": [
+      "P3-063"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-064": {
+    "policy_id": "POL-064",
+    "allowed_campaigns": [
+      "P3-064"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-065": {
+    "policy_id": "POL-065",
+    "allowed_campaigns": [
+      "P3-065"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-066": {
+    "policy_id": "POL-066",
+    "allowed_campaigns": [
+      "P3-066"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-067": {
+    "policy_id": "POL-067",
+    "allowed_campaigns": [
+      "P3-067"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-068": {
+    "policy_id": "POL-068",
+    "allowed_campaigns": [
+      "P3-068"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-069": {
+    "policy_id": "POL-069",
+    "allowed_campaigns": [
+      "P3-069"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-070": {
+    "policy_id": "POL-070",
+    "allowed_campaigns": [
+      "P3-070"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-071": {
+    "policy_id": "POL-071",
+    "allowed_campaigns": [
+      "P3-071"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-072": {
+    "policy_id": "POL-072",
+    "allowed_campaigns": [
+      "P3-072"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-073": {
+    "policy_id": "POL-073",
+    "allowed_campaigns": [
+      "P3-073"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-074": {
+    "policy_id": "POL-074",
+    "allowed_campaigns": [
+      "P3-074"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-075": {
+    "policy_id": "POL-075",
+    "allowed_campaigns": [
+      "P3-075"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-076": {
+    "policy_id": "POL-076",
+    "allowed_campaigns": [
+      "P3-076"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-077": {
+    "policy_id": "POL-077",
+    "allowed_campaigns": [
+      "P3-077"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-078": {
+    "policy_id": "POL-078",
+    "allowed_campaigns": [
+      "P3-078"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-079": {
+    "policy_id": "POL-079",
+    "allowed_campaigns": [
+      "P3-079"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-080": {
+    "policy_id": "POL-080",
+    "allowed_campaigns": [
+      "P3-080"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-081": {
+    "policy_id": "POL-081",
+    "allowed_campaigns": [
+      "P3-081"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-082": {
+    "policy_id": "POL-082",
+    "allowed_campaigns": [
+      "P3-082"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-083": {
+    "policy_id": "POL-083",
+    "allowed_campaigns": [
+      "P3-083"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-084": {
+    "policy_id": "POL-084",
+    "allowed_campaigns": [
+      "P3-084"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-085": {
+    "policy_id": "POL-085",
+    "allowed_campaigns": [
+      "P3-085"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-086": {
+    "policy_id": "POL-086",
+    "allowed_campaigns": [
+      "P3-086"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-087": {
+    "policy_id": "POL-087",
+    "allowed_campaigns": [
+      "P3-087"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-088": {
+    "policy_id": "POL-088",
+    "allowed_campaigns": [
+      "P3-088"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-089": {
+    "policy_id": "POL-089",
+    "allowed_campaigns": [
+      "P3-089"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-090": {
+    "policy_id": "POL-090",
+    "allowed_campaigns": [
+      "P3-090"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-091": {
+    "policy_id": "POL-091",
+    "allowed_campaigns": [
+      "P3-091"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-092": {
+    "policy_id": "POL-092",
+    "allowed_campaigns": [
+      "P3-092"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-093": {
+    "policy_id": "POL-093",
+    "allowed_campaigns": [
+      "P3-093"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-094": {
+    "policy_id": "POL-094",
+    "allowed_campaigns": [
+      "P3-094"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-095": {
+    "policy_id": "POL-095",
+    "allowed_campaigns": [
+      "P3-095"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-096": {
+    "policy_id": "POL-096",
+    "allowed_campaigns": [
+      "P3-096"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-097": {
+    "policy_id": "POL-097",
+    "allowed_campaigns": [
+      "P3-097"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-098": {
+    "policy_id": "POL-098",
+    "allowed_campaigns": [
+      "P3-098"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-099": {
+    "policy_id": "POL-099",
+    "allowed_campaigns": [
+      "P3-099"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-100": {
+    "policy_id": "POL-100",
+    "allowed_campaigns": [
+      "P3-100"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-101": {
+    "policy_id": "POL-101",
+    "allowed_campaigns": [
+      "P3-101"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-102": {
+    "policy_id": "POL-102",
+    "allowed_campaigns": [
+      "P3-102"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-103": {
+    "policy_id": "POL-103",
+    "allowed_campaigns": [
+      "P3-103"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-104": {
+    "policy_id": "POL-104",
+    "allowed_campaigns": [
+      "P3-104"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-105": {
+    "policy_id": "POL-105",
+    "allowed_campaigns": [
+      "P3-105"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-106": {
+    "policy_id": "POL-106",
+    "allowed_campaigns": [
+      "P3-106"
+    ],
+    "allow_basket": true,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-107": {
+    "policy_id": "POL-107",
+    "allowed_campaigns": [
+      "P3-107"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-108": {
+    "policy_id": "POL-108",
+    "allowed_campaigns": [
+      "P3-108"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-109": {
+    "policy_id": "POL-109",
+    "allowed_campaigns": [
+      "P3-109"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-110": {
+    "policy_id": "POL-110",
+    "allowed_campaigns": [
+      "P3-110"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-111": {
+    "policy_id": "POL-111",
+    "allowed_campaigns": [
+      "P3-111"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-112": {
+    "policy_id": "POL-112",
+    "allowed_campaigns": [
+      "P3-112"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-113": {
+    "policy_id": "POL-113",
+    "allowed_campaigns": [
+      "P3-113"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-114": {
+    "policy_id": "POL-114",
+    "allowed_campaigns": [
+      "P3-114"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-115": {
+    "policy_id": "POL-115",
+    "allowed_campaigns": [
+      "P3-115"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-116": {
+    "policy_id": "POL-116",
+    "allowed_campaigns": [
+      "P3-116"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-117": {
+    "policy_id": "POL-117",
+    "allowed_campaigns": [
+      "P3-117"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-118": {
+    "policy_id": "POL-118",
+    "allowed_campaigns": [
+      "P3-118"
+    ],
+    "allow_basket": true,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-119": {
+    "policy_id": "POL-119",
+    "allowed_campaigns": [
+      "P3-119"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-120": {
+    "policy_id": "POL-120",
+    "allowed_campaigns": [
+      "P3-120"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-121": {
+    "policy_id": "POL-121",
+    "allowed_campaigns": [
+      "P3-121"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-122": {
+    "policy_id": "POL-122",
+    "allowed_campaigns": [
+      "P3-122"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-123": {
+    "policy_id": "POL-123",
+    "allowed_campaigns": [
+      "P3-123"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-124": {
+    "policy_id": "POL-124",
+    "allowed_campaigns": [
+      "P3-124"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-125": {
+    "policy_id": "POL-125",
+    "allowed_campaigns": [
+      "P3-125"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-126": {
+    "policy_id": "POL-126",
+    "allowed_campaigns": [
+      "P3-126"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-127": {
+    "policy_id": "POL-127",
+    "allowed_campaigns": [
+      "P3-127"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-128": {
+    "policy_id": "POL-128",
+    "allowed_campaigns": [
+      "P3-128"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-129": {
+    "policy_id": "POL-129",
+    "allowed_campaigns": [
+      "P3-129"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-130": {
+    "policy_id": "POL-130",
+    "allowed_campaigns": [
+      "P3-130"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-131": {
+    "policy_id": "POL-131",
+    "allowed_campaigns": [
+      "P3-131"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-132": {
+    "policy_id": "POL-132",
+    "allowed_campaigns": [
+      "P3-132"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-133": {
+    "policy_id": "POL-133",
+    "allowed_campaigns": [
+      "P3-133"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-134": {
+    "policy_id": "POL-134",
+    "allowed_campaigns": [
+      "P3-134"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-135": {
+    "policy_id": "POL-135",
+    "allowed_campaigns": [
+      "P3-135"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-136": {
+    "policy_id": "POL-136",
+    "allowed_campaigns": [
+      "P3-136"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-137": {
+    "policy_id": "POL-137",
+    "allowed_campaigns": [
+      "P3-137"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-138": {
+    "policy_id": "POL-138",
+    "allowed_campaigns": [
+      "P3-138"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-139": {
+    "policy_id": "POL-139",
+    "allowed_campaigns": [
+      "P3-139"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-140": {
+    "policy_id": "POL-140",
+    "allowed_campaigns": [
+      "P3-140"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-141": {
+    "policy_id": "POL-141",
+    "allowed_campaigns": [
+      "P3-141"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-142": {
+    "policy_id": "POL-142",
+    "allowed_campaigns": [
+      "P3-142"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-143": {
+    "policy_id": "POL-143",
+    "allowed_campaigns": [
+      "P3-143"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-144": {
+    "policy_id": "POL-144",
+    "allowed_campaigns": [
+      "P3-144"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-145": {
+    "policy_id": "POL-145",
+    "allowed_campaigns": [
+      "P3-145"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-146": {
+    "policy_id": "POL-146",
+    "allowed_campaigns": [
+      "P3-146"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-147": {
+    "policy_id": "POL-147",
+    "allowed_campaigns": [
+      "P3-147"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-148": {
+    "policy_id": "POL-148",
+    "allowed_campaigns": [
+      "P3-148"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-149": {
+    "policy_id": "POL-149",
+    "allowed_campaigns": [
+      "P3-149"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-150": {
+    "policy_id": "POL-150",
+    "allowed_campaigns": [
+      "P3-150"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-151": {
+    "policy_id": "POL-151",
+    "allowed_campaigns": [
+      "P3-151"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-152": {
+    "policy_id": "POL-152",
+    "allowed_campaigns": [
+      "P3-152"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-153": {
+    "policy_id": "POL-153",
+    "allowed_campaigns": [
+      "P3-153"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-154": {
+    "policy_id": "POL-154",
+    "allowed_campaigns": [
+      "P3-154"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-155": {
+    "policy_id": "POL-155",
+    "allowed_campaigns": [
+      "P3-155"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-156": {
+    "policy_id": "POL-156",
+    "allowed_campaigns": [
+      "P3-156"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-157": {
+    "policy_id": "POL-157",
+    "allowed_campaigns": [
+      "P3-157"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-158": {
+    "policy_id": "POL-158",
+    "allowed_campaigns": [
+      "P3-158"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-159": {
+    "policy_id": "POL-159",
+    "allowed_campaigns": [
+      "P3-159"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-160": {
+    "policy_id": "POL-160",
+    "allowed_campaigns": [
+      "P3-160"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-161": {
+    "policy_id": "POL-161",
+    "allowed_campaigns": [
+      "P3-161"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-162": {
+    "policy_id": "POL-162",
+    "allowed_campaigns": [
+      "P3-162"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-163": {
+    "policy_id": "POL-163",
+    "allowed_campaigns": [
+      "P3-163"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-164": {
+    "policy_id": "POL-164",
+    "allowed_campaigns": [
+      "P3-164"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-165": {
+    "policy_id": "POL-165",
+    "allowed_campaigns": [
+      "P3-165"
+    ],
+    "allow_basket": true,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-166": {
+    "policy_id": "POL-166",
+    "allowed_campaigns": [
+      "P3-166"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-167": {
+    "policy_id": "POL-167",
+    "allowed_campaigns": [
+      "P3-167"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-168": {
+    "policy_id": "POL-168",
+    "allowed_campaigns": [
+      "P3-168"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-169": {
+    "policy_id": "POL-169",
+    "allowed_campaigns": [
+      "P3-169"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-170": {
+    "policy_id": "POL-170",
+    "allowed_campaigns": [
+      "P3-170"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-171": {
+    "policy_id": "POL-171",
+    "allowed_campaigns": [
+      "P3-171"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-172": {
+    "policy_id": "POL-172",
+    "allowed_campaigns": [
+      "P3-172"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-173": {
+    "policy_id": "POL-173",
+    "allowed_campaigns": [
+      "P3-173"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-174": {
+    "policy_id": "POL-174",
+    "allowed_campaigns": [
+      "P3-174"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-175": {
+    "policy_id": "POL-175",
+    "allowed_campaigns": [
+      "P3-175"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-176": {
+    "policy_id": "POL-176",
+    "allowed_campaigns": [
+      "P3-176"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-177": {
+    "policy_id": "POL-177",
+    "allowed_campaigns": [
+      "P3-177"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-178": {
+    "policy_id": "POL-178",
+    "allowed_campaigns": [
+      "P3-178"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-179": {
+    "policy_id": "POL-179",
+    "allowed_campaigns": [
+      "P3-179"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-180": {
+    "policy_id": "POL-180",
+    "allowed_campaigns": [
+      "P3-180"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-181": {
+    "policy_id": "POL-181",
+    "allowed_campaigns": [
+      "P3-181"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-182": {
+    "policy_id": "POL-182",
+    "allowed_campaigns": [
+      "P3-182"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-183": {
+    "policy_id": "POL-183",
+    "allowed_campaigns": [
+      "P3-183"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-184": {
+    "policy_id": "POL-184",
+    "allowed_campaigns": [
+      "P3-184"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-185": {
+    "policy_id": "POL-185",
+    "allowed_campaigns": [
+      "P3-185"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-186": {
+    "policy_id": "POL-186",
+    "allowed_campaigns": [
+      "P3-186"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-187": {
+    "policy_id": "POL-187",
+    "allowed_campaigns": [
+      "P3-187"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-188": {
+    "policy_id": "POL-188",
+    "allowed_campaigns": [
+      "P3-188"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-189": {
+    "policy_id": "POL-189",
+    "allowed_campaigns": [
+      "P3-189"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-190": {
+    "policy_id": "POL-190",
+    "allowed_campaigns": [
+      "P3-190"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-191": {
+    "policy_id": "POL-191",
+    "allowed_campaigns": [
+      "P3-191"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-192": {
+    "policy_id": "POL-192",
+    "allowed_campaigns": [
+      "P3-192"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-193": {
+    "policy_id": "POL-193",
+    "allowed_campaigns": [
+      "P3-193"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-194": {
+    "policy_id": "POL-194",
+    "allowed_campaigns": [
+      "P3-194"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-195": {
+    "policy_id": "POL-195",
+    "allowed_campaigns": [
+      "P3-195"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-196": {
+    "policy_id": "POL-196",
+    "allowed_campaigns": [
+      "P3-196"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-197": {
+    "policy_id": "POL-197",
+    "allowed_campaigns": [
+      "P3-197"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-198": {
+    "policy_id": "POL-198",
+    "allowed_campaigns": [
+      "P3-198"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-199": {
+    "policy_id": "POL-199",
+    "allowed_campaigns": [
+      "P3-199"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  },
+  "POL-200": {
+    "policy_id": "POL-200",
+    "allowed_campaigns": [
+      "P3-200"
+    ],
+    "allow_basket": false,
+    "valid_from": "2026-12-01T00:00:00+08:00",
+    "valid_to": "2027-02-01T00:00:00+08:00",
+    "notice_templates": {
+      "scope": "本权益限指定商品范围，详见已确认的活动规则。",
+      "member": "本权益需符合目录规定的会员资格。",
+      "prepay": "参与前须满足目录中的预付条件，请核对详情。",
+      "city": "仅在目录所列城市与门店履约。",
+      "threshold": "须达到目录规定的消费门槛后使用。",
+      "invites": "参与前须满足目录中的邀请条件。"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "dataset_version": "p3-20261211-v1",
+  "rules": 48,
+  "retrieval_cases": 72,
+  "business_eval": 200,
+  "dev": 120,
+  "holdout": 80,
+  "catalog_records": 760,
+  "policies": 200,
+  "provenance": "模拟业务规则与合成样本，非真实客户数据/历史审批结论",
+  "source_sha256": "cbb8e8f2bf780946bc89d77f5c6a3d7220edb2714d83a1dab1f6573a2b14de4a",
+  "split_limitations": "按构造场景家族整体分区，部分样本重新分配，保留source_mapping；两分区共享规则与基础错误机制，仍非外部独立盲测。近重复另行报告，不能用改ID证明语义独立。"
+}

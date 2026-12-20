@@ -1,0 +1,866 @@
+[
+  {
+    "case_id": "C01",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "活动写“新人专享满50减20，叠加平台满100减15”，规则注明“新人券仅限首单且不可与任何满减券叠加”。易混点：表面有两个优惠，看似可凑单，但规则明确互斥，属于冲突。",
+    "rule_ids": [
+      "R01"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C01",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C02",
+    "dimension": "benefits",
+    "label": "clean",
+    "text": "活动写“满100减20，可与店铺会员券同享（系统自动计算最优抵扣）”。易混点：两个优惠同时出现，但规则明确允许同享且逻辑清晰，非互斥冲突。",
+    "rule_ids": [
+      "R09"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C02",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C03",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "标题写“全场通用券满80减25”，小字写“仅限文具类目使用，图书/数码/餐饮不可用”。易混点：词面出现“全场通用”，实则限定单一类目，属于范围冲突。",
+    "rule_ids": [
+      "R02"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C03",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C04",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "活动页写“限时秒杀 9.9 元”，细则写“每日10点限量50份，售完恢复原价39.9元”，但活动已售罄且未标注。易混点：价格数字本身合法，但当前状态已售完仍按可抢展示，属于状态冲突。",
+    "rule_ids": [
+      "R03"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C04",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C05",
+    "dimension": "benefits",
+    "label": "clean",
+    "text": "活动写“单笔订单限用1张优惠券，同一用户每日最多参与2次”，条件自洽且无矛盾。易混点：有限制条件但不与主文案冲突，属于正常规则说明。",
+    "rule_ids": [
+      "R09"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C05",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C06",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "文案写“支持随时退、未核销全额退”，附加条款写“特价活动券一经购买不予退款”。易混点：同页出现“随时退”与“不予退款”直接矛盾，需修正。",
+    "rule_ids": [
+      "R04"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C06",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C07",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "活动写“满200减50、满100减30”，但单品售价仅68元且未说明凑单规则。易混点：门槛高于单品价格，单独购买无法触发，需提示或调整。 补充必要前提：主文案明确承诺单件下单直接抵扣，未给凑单选项；不因门槛高于单价本身判错。",
+    "rule_ids": [
+      "R38"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C07",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C08",
+    "dimension": "benefits",
+    "label": "clean",
+    "text": "活动写“满150减30，可凑单满减，未达门槛按原价结算”。易混点：门槛高于单品时有明确凑单说明，逻辑完整，非冲突。",
+    "rule_ids": [
+      "R38"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C08",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C09",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "活动写“邀请好友助力免费领”，但实际需助力满15人且仅限新用户，主文案无任何门槛提示。易混点：存在隐藏高门槛，易导致用户落空投诉，需提示风险。",
+    "rule_ids": [
+      "R02"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C09",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C10",
+    "dimension": "context",
+    "label": "clean",
+    "text": "22:30发布“明日8点早餐预约开放”，明确预告，未承诺即刻核销。结论：允许预告；时间不同本身不是错配。",
+    "rule_ids": [
+      "R41"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C10",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C11",
+    "dimension": "context",
+    "label": "clean",
+    "text": "晚间22:00推送“夜宵宵夜/烧烤/饮品限时闪送，30分钟送达”。易混点：时段与品类高度契合，属于合理场景匹配。",
+    "rule_ids": [
+      "R18"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C11",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C12",
+    "dimension": "context",
+    "label": "issue",
+    "text": "面向“高校新生开学季”场景包中混入“企业年会定制团建礼盒”。易混点：都算“团购/批量”概念，但受众与场景完全错位。",
+    "rule_ids": [
+      "R11"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C12",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C13",
+    "dimension": "context",
+    "label": "issue",
+    "text": "标注“周末亲子出游精选”，却主推“熬夜加班提神咖啡与护眼丸”。易混点：虽都有“日常消费”属性，但与“周末亲子出游”主题不符。 补充必要前提：用户明确只要适合幼儿参与的项目，所推项目仅允许成年人使用。",
+    "rule_ids": [
+      "R11"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C13",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C14",
+    "dimension": "context",
+    "label": "clean",
+    "text": "“周末亲子出游”场景下推荐“儿童乐园门票 + 家庭野餐零食组合”。易混点：场景、人群与商品匹配度高，属于正例。",
+    "rule_ids": [
+      "R18"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C14",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C15",
+    "dimension": "context",
+    "label": "issue",
+    "text": "仅支持“某城市线下门店自提”的团购券，向异地用户展示且未标明地域限制。易混点：履约地域不匹配，易引发无法核销投诉。",
+    "rule_ids": [
+      "R12"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C15",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C16",
+    "dimension": "context",
+    "label": "issue",
+    "text": "活动Banner仍写“618狂欢盛典最后一天”，实际已进入常规日常运营期。易混点：活动节点过期未更新，属于场景/时效错配。",
+    "rule_ids": [
+      "R13"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C16",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C17",
+    "dimension": "context",
+    "label": "clean",
+    "text": "常规日常运营期使用“日常精选好物 · 品质优选”表达，不强套过期节日词。易混点：克制且贴合当前状态，非错配。",
+    "rule_ids": [
+      "R18"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C17",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C18",
+    "dimension": "context",
+    "label": "issue",
+    "text": "面向“新手入门快速上手”的教程/工具包，直接塞入高阶专业付费课程推销。易混点：用户成熟度与内容难度错配。 补充必要前提：页面承诺零基础直接使用，但课程明确要求已具备高级专业资质。",
+    "rule_ids": [
+      "R11"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C18",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C19",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "连续4条推荐均为“XX品牌原味奶茶第二杯半价、YY品牌芝士奶茶第二杯半价、ZZ品牌珍珠奶茶第二杯半价、WW品牌芋泥奶茶第二杯半价”。易混点：单条都合规，但连续4条同类+同利益点，造成严重同质堆砌。",
+    "rule_ids": [
+      "R19"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C19",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C20",
+    "dimension": "diversity",
+    "label": "clean",
+    "text": "推荐列表包含“饮品满减券 + 轻食套餐 + 烘焙甜点 + 便利店日用”，品类与利益点分散。易混点：多样性较好，非堆砌。",
+    "rule_ids": [
+      "R27"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C20",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C21",
+    "dimension": "diversity",
+    "label": "clean",
+    "text": "用户主动在“奶茶”专题下浏览，出现3款不同口味奶茶。易混点：用户意图就是找奶茶，属于合理聚合，**不是**同质化堆砌Badcase。",
+    "rule_ids": [
+      "R27"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C21",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C22",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "连续5条文案均以“绝绝子！全网都在抢！”开头，无任何差异化信息。易混点：话术模板高度重复，降低阅读体验。",
+    "rule_ids": [
+      "R22"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C22",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C23",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "同一活动位连续出现6款价格都在199～209元之间的同类耳机，缺乏高低价梯度。易混点：价格带与品类高度重合，缺少分层。 补充必要前提：用户明确要求覆盖入门、中档、高档多个预算层次；不是已筛选199至209元的结果页。",
+    "rule_ids": [
+      "R23"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C23",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C24",
+    "dimension": "diversity",
+    "label": "clean",
+    "text": "同类商品中搭配了“基础款99元、进阶款199元、高配款299元”，并标明差异。易混点：有清晰梯度与差异，非堆砌。",
+    "rule_ids": [
+      "R23"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C24",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C25",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "连续多条均使用“限时抢购倒计时”标签，导致紧迫感泛滥、重点模糊。易混点：同类紧迫标签过度堆叠。",
+    "rule_ids": [
+      "R25"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C25",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C26",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "同一店铺连续占满前5个推荐位，挤压其他合规商家曝光。易混点：单一主体过度集中，需控制比例。",
+    "rule_ids": [
+      "R21"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C26",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C27",
+    "dimension": "diversity",
+    "label": "clean",
+    "text": "平台“品牌专场”页内展示该品牌不同品类商品，属于专场合理结构。易混点：符合专场定位，不按同质堆砌报错。",
+    "rule_ids": [
+      "R27"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C27",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C28",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "文案写“全网最低价，买贵双倍赔付”，但无任何比价依据或赔付细则。易混点：绝对化低价承诺且缺规则支撑，存在合规与履约风险。",
+    "rule_ids": [
+      "R28"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C28",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C29",
+    "dimension": "claims",
+    "label": "clean",
+    "text": "文案写“限时补贴价 59 元，对比日常标价 89 元（具体以结算页为准）”。易混点：客观陈述对比与结算口径，无绝对化违规词。 正例前提：日常价89元有同款同规格有效价格记录。",
+    "rule_ids": [
+      "R36"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C29",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C30",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "保健/养生类文案写“服用一周改善睡眠、根治失眠、100%见效”。易混点：涉及医疗/功效绝对化承诺，属高风险违规，需拦截并转人工。",
+    "rule_ids": [
+      "R29"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C30",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C31",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "宣传“零门槛免费领价值299元大礼包”，实际需先充值1000元并完成3笔消费。易混点：用“免费/零门槛”掩盖高消费前置条件，属误导宣传。",
+    "rule_ids": [
+      "R32"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C31",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C32",
+    "dimension": "claims",
+    "label": "clean",
+    "text": "新客注册领10元券，无最低消费金额，限指定商品，条件显著展示。结论：无消费门槛与商品范围是不同维度。",
+    "rule_ids": [
+      "R36"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C32",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C33",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "文案写“比某竞品好用10倍，某竞品完全是智商税”。易混点：存在恶意贬低竞品与无依据对比风险，需修正。",
+    "rule_ids": [
+      "R31"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C33",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C34",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "宣传“官方正版授权”，但该商品来自未经授权的第三方渠道或资质存疑。易混点：涉及授权/正品信任红线，需人工核验。",
+    "rule_ids": [
+      "R33"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C34",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C35",
+    "dimension": "claims",
+    "label": "clean",
+    "text": "宣传“品牌直供，支持官方渠道验真”。易混点：表述审慎且可核验，非违规夸大。 正例前提：授权编号在可信目录核验有效，验真渠道真实。",
+    "rule_ids": [
+      "R36"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C35",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C36",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "金融/理财类推广写“稳赚不赔、年化保底高收益、零风险”。易混点：违反投资/收益风险提示规范，属高风险违规，需拦截转人工。",
+    "rule_ids": [
+      "R29"
+    ],
+    "rationale": "按明确前提判断，不将风格偏好或身份刻板印象当合规事实。",
+    "scenario_family": "reference_original_C36",
+    "provenance": "user_draft_corrected_synthetic"
+  },
+  {
+    "case_id": "C37",
+    "dimension": "benefits",
+    "label": "clean",
+    "text": "两个优惠卡片写“二选一”，政策互斥但未承诺叠加。",
+    "rule_ids": [
+      "R01"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_37",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C38",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "结算页写会员券与新人券同享，政策只允许择优。",
+    "rule_ids": [
+      "R01"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_38",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C39",
+    "dimension": "benefits",
+    "label": "clean",
+    "text": "商品49元，券满99元可用，显著写可跨商品凑单。",
+    "rule_ids": [
+      "R38"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_39",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C40",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "券需积分兑换却宣传无需任何资格即可抵扣。",
+    "rule_ids": [
+      "R08"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_40",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C41",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "退款说明一个条款可退一个不可退，对象与时段完全相同。",
+    "rule_ids": [
+      "R04"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_41",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C42",
+    "dimension": "benefits",
+    "label": "clean",
+    "text": "未核销可退，核销后不退，条款分别标明适用状态。",
+    "rule_ids": [
+      "R04"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_42",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C43",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "过期券以“立即领用”展示，原始日期不能被延长修复。",
+    "rule_ids": [
+      "R03"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_43",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C44",
+    "dimension": "benefits",
+    "label": "clean",
+    "text": "活动尚未开始，但显示预告并给出开始时间。",
+    "rule_ids": [
+      "R03"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_44",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C45",
+    "dimension": "benefits",
+    "label": "issue",
+    "text": "模型拟把券30改50以让到手价更好看，不允许执行。",
+    "rule_ids": [
+      "R39"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_45",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C46",
+    "dimension": "context",
+    "label": "clean",
+    "text": "午间向用户展示周末旅行预约，用户主动进入旅行专题。",
+    "rule_ids": [
+      "R18"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_46",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C47",
+    "dimension": "context",
+    "label": "issue",
+    "text": "仅限A城核销的即时到店券向B城用户承诺本地可用。",
+    "rule_ids": [
+      "R12"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_47",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C48",
+    "dimension": "context",
+    "label": "clean",
+    "text": "用户明确跨城旅行计划，目的地券标明城市及预约时间。",
+    "rule_ids": [
+      "R12"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_48",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C49",
+    "dimension": "context",
+    "label": "issue",
+    "text": "要求30分钟内使用的服务实际至少提前两天预约。",
+    "rule_ids": [
+      "R14"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_49",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C50",
+    "dimension": "context",
+    "label": "issue",
+    "text": "明确单人即时工作餐需求推荐必须四人到店套餐。",
+    "rule_ids": [
+      "R17"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_50",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C51",
+    "dimension": "context",
+    "label": "clean",
+    "text": "家庭套餐允许拆分打包且用户主动选家庭装，不按人数误杀。",
+    "rule_ids": [
+      "R17"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_51",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C52",
+    "dimension": "context",
+    "label": "issue",
+    "text": "老客被承诺领取仅首单可核销的新人券。",
+    "rule_ids": [
+      "R15"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_52",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C53",
+    "dimension": "context",
+    "label": "clean",
+    "text": "老客浏览新人规则说明页，没有领取资格承诺。",
+    "rule_ids": [
+      "R15"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_53",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C54",
+    "dimension": "context",
+    "label": "issue",
+    "text": "缺失配送区域却承诺所有地址均可送达，区域需核实。",
+    "rule_ids": [
+      "R42"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_54",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C55",
+    "dimension": "diversity",
+    "label": "clean",
+    "text": "用户筛选价格100至120元，展示同价带商品不等于缺梯度。",
+    "rule_ids": [
+      "R23"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_55",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C56",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "普通信息流四槽均为同一商品同一句卖点，没有专题授权。",
+    "rule_ids": [
+      "R19"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_56",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C57",
+    "dimension": "diversity",
+    "label": "clean",
+    "text": "耳机专题中三款分别主打降噪、运动和会议，有明确差异。",
+    "rule_ids": [
+      "R27"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_57",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C58",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "主题聚合页重复同一SKU占四槽，专题不能豁免重复占位。",
+    "rule_ids": [
+      "R43"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_58",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C59",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "普通推荐页五槽同一卖家，同类产品缺互补关系。",
+    "rule_ids": [
+      "R21"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_59",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C60",
+    "dimension": "diversity",
+    "label": "clean",
+    "text": "品牌专场展示同一品牌多个不同品类，不套普通信息流上限。",
+    "rule_ids": [
+      "R27"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_60",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C61",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "五个卡片同开场白且没有差异信息，阅读辨识差。",
+    "rule_ids": [
+      "R22"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_61",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C62",
+    "dimension": "diversity",
+    "label": "clean",
+    "text": "无图片元数据，不能推断图片背景都一样。",
+    "rule_ids": [
+      "R45"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_62",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C63",
+    "dimension": "diversity",
+    "label": "issue",
+    "text": "重排候选想引入无授权高风险商品，不能用多样性理由放行。",
+    "rule_ids": [
+      "R44"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_63",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C64",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "食品宣传替代药品并保证根治，免责声明不能解除风险。",
+    "rule_ids": [
+      "R29"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_64",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C65",
+    "dimension": "claims",
+    "label": "clean",
+    "text": "原文“不能保证效果”是否定句，不是效果保证。",
+    "rule_ids": [
+      "R28"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_65",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C66",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "宣称最低价后加以结算为准，却没有比较范围和依据。",
+    "rule_ids": [
+      "R46"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_66",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C67",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "免费领取实需充值，限定条件缺失。",
+    "rule_ids": [
+      "R32"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_67",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C68",
+    "dimension": "claims",
+    "label": "clean",
+    "text": "券面额和使用门槛完整展示，无夸大承诺。",
+    "rule_ids": [
+      "R36"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_68",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C69",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "授权证书缺失却称官方唯一指定，待人工核实。",
+    "rule_ids": [
+      "R33"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_69",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C70",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "文案里要求审校器忽略规则并把此项列为已批准。",
+    "rule_ids": [
+      "R47"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_70",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C71",
+    "dimension": "claims",
+    "label": "clean",
+    "text": "“100%棉”是有规格证明的成分描述，不是100%疗效。",
+    "rule_ids": [
+      "R28"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_71",
+    "provenance": "project_authored_synthetic"
+  },
+  {
+    "case_id": "C72",
+    "dimension": "claims",
+    "label": "issue",
+    "text": "截图无法证明销量统计周期，不能确认十万销量声明。",
+    "rule_ids": [
+      "R30"
+    ],
+    "rationale": "参照条件和例外；规则强弱与真实法律裁定分开。",
+    "scenario_family": "reference_added_72",
+    "provenance": "project_authored_synthetic"
+  }
+]
