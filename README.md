@@ -16,7 +16,7 @@
 
 ## 运行
 
-Python 3.11+。以下离线命令只用标准库，不调用付费接口。
+Python 3.11+。
 
 ```bash
 python -m unittest discover
@@ -25,7 +25,7 @@ python run_p3.py --guard-tests
 python run_p3.py --demo --backend replay --variant v2
 ```
 
-交互式本地服务可运行 `python -m pip install -r requirements.txt` 后 `python server.py`，打开 http://127.0.0.1:8766 。默认不调用付费模型。
+交互式本地服务可运行 `python -m pip install -r requirements.txt` 后 `python server.py`，打开 http://127.0.0.1:8766 。
 
 真实模型调用为可选功能，运行 `python server.py --live` 会提示输入自己的 Key。也可用环境变量 DEEPSEEK_API_KEY。
 
