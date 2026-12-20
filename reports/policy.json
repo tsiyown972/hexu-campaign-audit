@@ -1,0 +1,114 @@
+[
+  {
+    "rule": "原版",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 60,
+    "added_misses": 0
+  },
+  {
+    "rule": "R19",
+    "exact": 55,
+    "gain": 1,
+    "loss": 0,
+    "extra": 51,
+    "added_misses": 3
+  },
+  {
+    "rule": "R20",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 58,
+    "added_misses": 2
+  },
+  {
+    "rule": "R21",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 60,
+    "added_misses": 5
+  },
+  {
+    "rule": "R22",
+    "exact": 56,
+    "gain": 2,
+    "loss": 0,
+    "extra": 49,
+    "added_misses": 0
+  },
+  {
+    "rule": "R23",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 60,
+    "added_misses": 0
+  },
+  {
+    "rule": "R24",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 60,
+    "added_misses": 2
+  },
+  {
+    "rule": "R25",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 60,
+    "added_misses": 0
+  },
+  {
+    "rule": "R26",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 59,
+    "added_misses": 0
+  },
+  {
+    "rule": "R27",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 60,
+    "added_misses": 0
+  },
+  {
+    "rule": "R43",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 52,
+    "added_misses": 2
+  },
+  {
+    "rule": "R44",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 60,
+    "added_misses": 0
+  },
+  {
+    "rule": "R45",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 60,
+    "added_misses": 0
+  },
+  {
+    "rule": "全部",
+    "exact": 54,
+    "gain": 0,
+    "loss": 0,
+    "extra": 29,
+    "added_misses": 14
+  }
+]

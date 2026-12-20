@@ -1,0 +1,29 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>活动审校 · 规则回放</title>
+<style>body{margin:0;background:#f3f6f8;color:#192f43;font:16px/1.7 "Microsoft YaHei",sans-serif}header{background:#153749;color:white;padding:18px 6%}main{max-width:1140px;margin:auto;padding:18px}h1,h2,p{margin:6px 0}h2{font-size:20px}article{padding:20px;background:white;margin:15px 0;border-radius:10px}button,select,input,textarea{padding:9px;font:inherit;border-radius:6px;border:1px solid #adc7ca;background:white;color:#135b5b;max-width:100%;box-sizing:border-box}button{cursor:pointer}button:hover,button.on{background:#106b68;color:white}label{display:block}strong{font-size:24px;color:#046960}#warning{color:#a3371b}.grid{display:grid;grid-template-columns:35% 1fr;gap:22px}#cases{max-height:410px;overflow:auto}#cases button{width:100%;text-align:left;margin:2px 0}small{color:#526477}textarea{width:100%}summary{cursor:pointer}#stats{display:flex;gap:25px;flex-wrap:wrap}@media(max-width:720px){.grid{display:block}#cases{max-height:140px}h1{font-size:24px}}</style>
+<header>营销活动智能审校　 /　策略回放与人工复核</header><main><h1>减少重复提示，会漏掉什么？</h1>
+<p>同一批 80 条模拟活动。基于 V2 已有输出做离线假设检验，不会修改线上规则，也不会调用模型。</p>
+<article><button id="all">模拟关闭全部重复提示</button> <button id="reset">还原 V2</button><details><summary>按规则选择要关闭的提示</summary><div id="options"></div></details>
+<div id="stats"></div><p id="warning"></p><small>整题要求风险规则和位置都正确，技术失败计错。标签按规则与位置组合计数，使用保留的原始输出。新增漏检仅统计本次隐藏的原有正确标签。</small></article>
+<article><h2>逐条核对</h2><select id="filter"><option>受影响</option><option>新增漏检</option><option>整题退步</option><option>整题改对</option><option>技术失败</option><option>全部</option></select> <input id="search" placeholder="输入活动编号或规则编号"> <button id="export">导出结果与复核记录</button>
+<div class="grid"><div id="cases"></div><div id="view"></div></div></article><small>人工意见仅在当前页面保留。关闭前请导出。规则编号后的 @S1 指第一处商品位置，@campaign 指活动整体。</small></main>
+<script>
+const data=DATA_HERE,$=x=>document.getElementById(x),notes={};let result=[],key='';
+const show=a=>a.join('、')||'无',sum=f=>result.reduce((a,r)=>a+Number(f(r)),0);
+for(let [k,v] of Object.entries(data.rules)){let l=document.createElement('label'),e=document.createElement('input');e.type='checkbox';e.value=k;e.onchange=render;l.append(e,k+'　'+v);$('options').append(l)}
+function render(){
+let hide=[...document.querySelectorAll('input:checked')].map(e=>e.value);key=hide.join(',');
+result=data.rows.map(r=>{let cur=r.raw.filter(x=>!hide.includes(x.split('@')[0])),lost=r.gold.filter(x=>r.raw.includes(x)&&!cur.includes(x)),extra=cur.filter(x=>!r.gold.includes(x)),miss=r.gold.filter(x=>!cur.includes(x)),ok=!r.error&&!extra.length&&!miss.length;return {...r,cur,lost,extra,miss,ok}});
+let lost=sum(r=>r.lost.length),extra=sum(r=>r.extra.length);
+$('stats').innerHTML=[['整题正确',sum(r=>r.ok)+'/80'],['额外标签',extra],['新增漏检',lost],['整题改对',sum(r=>!r.old&&r.ok)],['整题退步',sum(r=>r.old&&!r.ok)]].map(([k,v])=>'<p>'+k+'<br><strong>'+v+'</strong></p>').join('');
+$('warning').textContent=lost?'不建议直接关闭。请优先复核新增漏检的活动。':hide.length?'当前样本没有发现新增漏检，仍需用新样本验证。':'V1 整题正确 36 条，V2 正确 54 条。试着改变提示策略，再查看受影响的活动。';
+list()}
+function list(){
+let i=$('filter').selectedIndex,q=$('search').value.trim().toUpperCase();let rows=result.filter(r=>[r.cur.length!==r.raw.length,r.lost.length,r.old&&!r.ok,!r.old&&r.ok,r.error,true][i]&&[r.id,...r.gold,...r.raw].join(' ').toUpperCase().includes(q)).sort((a,b)=>b.lost.length-a.lost.length);
+$('cases').replaceChildren();$('view').textContent='没有符合条件的活动。';
+for(let r of rows){let b=document.createElement('button');b.textContent=r.id+'　'+(r.lost.length?'新增漏检':r.error?'技术失败':r.ok?'完全匹配':'需核对');b.onclick=()=>{document.querySelectorAll('#cases button').forEach(t=>t.classList.remove('on'));b.classList.add('on');let id=key+'|'+r.id;
+$('view').innerHTML='<h2>'+r.id+'　'+r.scene+'</h2>'+[['标准标注',r.gold],['V1 输出',r.v1],['V2 输出',r.raw],['模拟后',r.cur],['新增漏检',r.lost],['仍多报',r.extra],['全部漏检',r.miss]].map(([k,a])=>'<p><b>'+k+'</b>　'+show(a)+'</p>').join('')+'<textarea placeholder="复核意见，例如保留规则、改为提示或补充证据"></textarea>';
+let box=document.querySelector('textarea');box.value=notes[id]||'';box.oninput=()=>notes[id]=box.value};$('cases').append(b)}
+$('cases').firstChild?.click()}
+function toggle(v){document.querySelectorAll('input[type=checkbox]').forEach(e=>e.checked=v);$('filter').selectedIndex=v?0:5;$('search').value='';render()}
+$('reset').onclick=()=>toggle(false);$('all').onclick=()=>toggle(true);$('search').oninput=list;$('filter').onchange=list;$('export').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({hidden:key,result,notes},null,2)]));a.download='audit-replay.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};toggle(false)
+</script></html>
