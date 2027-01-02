@@ -118,7 +118,7 @@ def generate():
     data = json.dumps(panels, ensure_ascii=False, separators=(",", ":")).replace(
         "<", r"\u003c"
     )
-    (root / "index.html").write_text(
+    (root / "comparison.html").write_text(
         template.replace("@@DATA@@", data), encoding="utf8", newline="\n"
     )
 

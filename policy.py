@@ -39,4 +39,4 @@ if __name__=='__main__':
     template=root/'policy_template.html'
     if template.exists():
         bundle=dict(rows=rows,rules={k:v['criterion'] for k,v in rules.items() if k in allowed})
-        (root/'policy.html').write_text(template.read_text(encoding='utf8').replace('DATA_HERE',json.dumps(bundle,ensure_ascii=False)),encoding='utf8')
+        (root/'policy_review.html').write_text(template.read_text(encoding='utf8').replace('DATA_HERE',json.dumps(bundle,ensure_ascii=False)),encoding='utf8')

@@ -1,20 +1,20 @@
 # 营销活动智能审校工作台
 
-[审校总览](demo.html) · [活动审校与复核](cases.html) · [错例明细](review/index.html)
+[在线工作台](https://campaign-review-58qa.onrender.com/) · [工作概览](demo.html) · [活动审校](cases.html)
 
-下载并解压后打开 demo.html。在错例复盘中选择“退步”，可查看两条由对变错的活动及误报位置。
+从工作概览选择一场活动，查看展示位、优惠条件及风险证据。复核决定保存在当前浏览器中。
 
 上线前核对优惠条件、参与人群、重复内容和宣传用语，按问题类型和页面位置逐条检查。
 
 ## 两版审核对照
 
-[80 条活动明细](review/promotions.csv) · [审核复盘页](review/index.html) · [规则调整对比](policy.html)
+[80 条活动明细](review/promotions.csv) · [审核复盘页](review/comparison.html) · [规则调整对比](policy_review.html)
 
 同一批 80 条模拟活动中，新版改对 20 条，另有 2 条原来正确的活动被判错。24 条正常活动中，被误报的从 7 条减至 1 条。
 
 关闭低优先级的重复提示后，多余提示从 60 个减至 29 个，同时漏掉了 14 个原本识别正确的问题。两种设置下完整判断正确的活动都是 54 条，因此保留重复提示，按出现位置逐条复核。
 
-下载仓库后，直接打开 `review/index.html` 可筛选、排序并导出明细。运行 `python review/generate.py` 可用已有的审核记录和规则表重算结果。运行 `python policy.py` 可逐条比较规则调整的影响。
+下载仓库后，直接打开 `review/comparison.html` 可筛选、排序并导出明细。运行 `python review/generate.py` 可用已有的审核记录和规则表重算结果。运行 `python policy.py` 可逐条比较规则调整的影响。
 
 ## 先看演示
 
