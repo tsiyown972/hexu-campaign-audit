@@ -256,10 +256,10 @@ function App({
           children: [_jsx(I, {
             n: "shield",
             size: 28
-          }), "\u6838\u5E8F"]
+          }), "活动审校"]
         }), _jsx("span", {
           className: "sub",
-          children: "\u8425\u9500\u5BA1\u6821\u5E73\u53F0"
+          children: "智能审校工作台"
         }), ['审校工作台', '规则库', '数据概览', '复核记录'].map((t, i) => _jsxs("button", {
           className: page === i ? 'active' : '',
           onClick: () => go(i),
